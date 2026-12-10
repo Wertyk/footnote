@@ -1,0 +1,347 @@
+.claim-stage {
+  --claim-cap: 246px;
+  --truth-cap: 200px;
+  --inset: clamp(16px, 3.4cqw, 28px);
+  --stage-ease: cubic-bezier(0.7, 0, 0.15, 1);
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  min-block-size: clamp(600px, 96vw, 800px);
+  line-height: 1.4;
+}
+
+.claim-stage-wide {
+  --claim-cap: 330px;
+  --truth-cap: 300px;
+  min-block-size: clamp(620px, 64vw, 900px);
+}
+
+.claim-panel {
+  position: relative;
+  flex: 3.7 1 0;
+  min-block-size: clamp(150px, 19cqw, 200px);
+  overflow: hidden;
+  color: var(--yellow-ink);
+  background: var(--yellow);
+  transition: flex-grow 0.9s var(--stage-ease);
+}
+
+.claim-stage-final .claim-panel {
+  flex-grow: 1.4;
+  min-block-size: clamp(108px, 16cqw, 170px);
+}
+
+.claim-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: clamp(14px, 2.8cqw, 24px) var(--inset) 0;
+  font-size: clamp(13px, 1.9cqw, 16px);
+  font-weight: 600;
+}
+
+.claim-number,
+.claim-decision {
+  position: absolute;
+  top: clamp(44px, 7.4cqw, 66px);
+  color: inherit;
+  font-size: min(var(--figure-size, 30cqw), var(--claim-cap));
+  font-weight: 900;
+  font-stretch: 50%;
+  line-height: 0.87;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  transition:
+    transform 0.7s var(--stage-ease),
+    opacity 0.15s;
+}
+
+.claim-number {
+  left: var(--inset);
+  transform: translateY(min(9cqw, 74px));
+  transform-origin: 0 0;
+}
+
+.claim-number.claim-words {
+  max-inline-size: 80%;
+  font-size: clamp(25px, 7cqw, 92px);
+  line-height: 1;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.claim-number sup {
+  display: inline-block;
+  margin-inline-start: 0.12em;
+  vertical-align: top;
+  font-size: 0.26em;
+  line-height: 1;
+  color: var(--yellow-strike);
+}
+
+.claim-decision {
+  right: var(--inset);
+  max-inline-size: 90%;
+  font-size: min(25cqw, var(--claim-cap));
+  transform: translateY(min(9cqw, 74px));
+  transform-origin: 100% 0;
+}
+
+:where(.claim-stage-decided) .claim-number,
+:where(.claim-stage-final) .claim-decision {
+  transform: scale(0.34);
+}
+
+:where(.claim-stage-final:not(.claim-stage-decided)) .claim-number {
+  transform: scale(0.5);
+}
+
+:where(.claim-stage-decided, .claim-stage-final) .claim-words {
+  max-inline-size: 62%;
+  font-size: clamp(18px, 4cqw, 38px);
+  transform: none;
+}
+
+.claim-values s {
+  position: relative;
+  text-decoration: line-through;
+  text-decoration-color: transparent;
+}
+
+.claim-values s::after {
+  content: "";
+  position: absolute;
+  inset: 47% -2% auto;
+  block-size: max(4px, 0.1em);
+  background: var(--yellow-strike);
+  transform: rotate(-5deg) scaleX(1);
+  transform-origin: left center;
+  transition: transform 0.35s ease-out 0.15s;
+}
+
+.claim-scan {
+  position: absolute;
+  inset: 0 auto 0 -18%;
+  inline-size: 14%;
+  background: #15161a22;
+  border-inline-end: 3px solid var(--yellow-ink);
+  pointer-events: none;
+}
+.claim-stage-reading .claim-scan {
+  left: 104%;
+  transition: left 1.8s linear;
+}
+
+.stage-footnote {
+  flex: 2.3 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: clamp(9px, 1.9cqw, 16px);
+  min-inline-size: 0;
+  padding: var(--inset);
+  color: var(--fn-ink);
+  background: var(--fn);
+  transition: flex-grow 0.9s var(--stage-ease);
+}
+
+.claim-stage-final .stage-footnote {
+  flex-grow: 4.6;
+}
+
+.stage-ruler {
+  flex: none;
+  inline-size: 22cqw;
+  block-size: 2px;
+  background: currentColor;
+}
+
+.stage-reason {
+  font-size: clamp(13px, 1.95cqw, 16px);
+  text-wrap: pretty;
+}
+
+.stage-reason a {
+  color: var(--fn-link);
+  white-space: nowrap;
+}
+
+.stage-reason a:focus-visible {
+  outline-color: var(--fn-link);
+}
+
+.stage-reason sup {
+  margin-inline-end: 0.15em;
+  color: var(--fn-failed);
+  font-weight: 700;
+}
+
+.stage-truth {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(4px, 1.2cqw, 10px);
+  font-size: clamp(13px, 2cqw, 17px);
+  font-weight: 600;
+}
+
+.stage-truth > .num {
+  color: var(--fn-muted);
+  font-weight: 400;
+}
+
+.stage-truth:not(:empty) {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.4s 0.35s,
+    transform 0.7s ease-out 0.2s;
+}
+
+.truth-number {
+  --figure-size: 25cqw;
+  font-size: min(var(--figure-size), var(--truth-cap));
+  font-weight: 900;
+  font-stretch: 50%;
+  white-space: nowrap;
+  line-height: 0.88;
+  letter-spacing: -0.02em;
+}
+
+.figure-short {
+  --figure-size: 30cqw;
+}
+.figure-medium {
+  --figure-size: 23cqw;
+}
+.figure-long {
+  --figure-size: 17cqw;
+}
+.figure-extra-long {
+  --figure-size: 10.5cqw;
+}
+.figure-dense {
+  --figure-size: 5.4cqw;
+}
+.figure-max {
+  --figure-size: 3.1cqw;
+}
+
+.stage-checks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.7cqw, 14px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.stage-slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  min-block-size: clamp(74px, 12.4cqw, 104px);
+  border: 1px dashed var(--slot-line);
+  padding: clamp(6px, 1.6cqw, 14px);
+  color: var(--fn-muted);
+  font-size: clamp(11px, 1.8cqw, 14px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.stage-slot-l1 {
+  --tilt: -3deg;
+}
+.stage-slot-l2 {
+  --tilt: 2deg;
+}
+.stage-slot-l3 {
+  --tilt: -5deg;
+}
+
+.stage-slot > :where(span[aria-hidden="true"]) {
+  opacity: 0;
+}
+
+.stage-stamp {
+  position: absolute;
+  inset: 4px;
+  display: grid;
+  align-content: center;
+  gap: 3px;
+  padding: 2px;
+  border: clamp(2px, 0.5cqw, 4px) solid currentColor;
+  text-align: center;
+  color: var(--fn-passed);
+  background: var(--fn);
+  transform: rotate(var(--tilt)) scale(1);
+  transition:
+    transform 0.2s ease-out,
+    opacity 0.08s linear;
+}
+
+.stage-stamp > span {
+  font-weight: 600;
+  font-stretch: 75%;
+}
+
+.stage-stamp strong {
+  font-size: clamp(15px, 4.1cqw, 34px);
+  line-height: 1;
+  font-weight: 900;
+  font-stretch: 55%;
+  letter-spacing: 0.03em;
+}
+
+.stage-stamp-fail {
+  color: var(--fn);
+  background: var(--fn-failed);
+  border-color: var(--fn-failed);
+}
+
+.stage-outcome {
+  font-size: clamp(18px, 3.1cqw, 26px);
+  line-height: 1.15;
+  font-weight: 800;
+  font-stretch: 70%;
+  text-wrap: balance;
+}
+.stage-outcome:empty {
+  margin-block-start: calc(-1 * clamp(9px, 1.9cqw, 16px));
+}
+
+@starting-style {
+  .claim-decision {
+    opacity: 0;
+    transform: translateY(min(9cqw, 74px)) scale(1.6);
+  }
+
+  .claim-values s::after {
+    transform: rotate(-5deg) scaleX(0);
+  }
+
+  .stage-truth:not(:empty) {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  .stage-stamp {
+    opacity: 0;
+    transform: rotate(var(--tilt)) scale(1.4);
+  }
+}
+
+.claim-stage:not(.claim-stage-animated) *,
+.claim-stage:not(.claim-stage-animated) *::after {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .claim-stage.claim-stage-animated *,
+  .claim-stage.claim-stage-animated *::after {
+    transition: none;
+  }
+}

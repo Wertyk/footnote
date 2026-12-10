@@ -1,0 +1,20 @@
+{
+  "name": "@footnote/infrastructure",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@footnote/application": "workspace:*",
+    "@footnote/contracts-abi": "workspace:*",
+    "@footnote/domain": "workspace:*",
+    "@openzeppelin/merkle-tree": "catalog:",
+    "viem": "catalog:",
+    "zod": "catalog:"
+  }
+}

@@ -1,0 +1,22 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+cache_path = "cache"
+libs = ["node_modules"]
+solc = "0.8.39"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 800
+fs_permissions = [{ access = "read", path = "../vectors" }]
+remappings = [
+  "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+  "base-std/=node_modules/base-std/src/",
+  "forge-std/=node_modules/forge-std/src/",
+]
+
+[fuzz]
+runs = 512
+
+[rpc_endpoints]
+base_sepolia = "${BASE_SEPOLIA_RPC_URL}"

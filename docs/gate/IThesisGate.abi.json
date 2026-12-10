@@ -1,0 +1,268 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [
+      {
+        "name": "registry",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "type": "function",
+    "name": "evaluate",
+    "inputs": [
+      {
+        "name": "cik",
+        "type": "uint64",
+        "internalType": "uint64"
+      },
+      {
+        "name": "evidence",
+        "type": "tuple",
+        "internalType": "struct IThesisGate.Evidence",
+        "components": [
+          {
+            "name": "current",
+            "type": "tuple",
+            "internalType": "struct IThesisGate.Fact",
+            "components": [
+              {
+                "name": "tag",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "unit",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "startDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "endDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "value",
+                "type": "int128",
+                "internalType": "int128"
+              }
+            ]
+          },
+          {
+            "name": "prior",
+            "type": "tuple",
+            "internalType": "struct IThesisGate.Fact",
+            "components": [
+              {
+                "name": "tag",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "unit",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "startDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "endDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "value",
+                "type": "int128",
+                "internalType": "int128"
+              }
+            ]
+          },
+          {
+            "name": "opCurrent",
+            "type": "tuple",
+            "internalType": "struct IThesisGate.Fact",
+            "components": [
+              {
+                "name": "tag",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "unit",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "startDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "endDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "value",
+                "type": "int128",
+                "internalType": "int128"
+              }
+            ]
+          },
+          {
+            "name": "opPrior",
+            "type": "tuple",
+            "internalType": "struct IThesisGate.Fact",
+            "components": [
+              {
+                "name": "tag",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "unit",
+                "type": "bytes32",
+                "internalType": "bytes32"
+              },
+              {
+                "name": "startDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "endDay",
+                "type": "uint32",
+                "internalType": "uint32"
+              },
+              {
+                "name": "value",
+                "type": "int128",
+                "internalType": "int128"
+              }
+            ]
+          },
+          {
+            "name": "currentProof",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          },
+          {
+            "name": "priorProof",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          },
+          {
+            "name": "opCurrentProof",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          },
+          {
+            "name": "opPriorProof",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          },
+          {
+            "name": "hasClaim",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "claimedBps",
+            "type": "int256",
+            "internalType": "int256"
+          }
+        ]
+      },
+      {
+        "name": "minGrowthBps",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "mask",
+        "type": "uint8",
+        "internalType": "uint8"
+      },
+      {
+        "name": "reason",
+        "type": "uint8",
+        "internalType": "enum IThesisGate.Reason"
+      },
+      {
+        "name": "actualBps",
+        "type": "int256",
+        "internalType": "int256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "leafOf",
+    "inputs": [
+      {
+        "name": "cik",
+        "type": "uint64",
+        "internalType": "uint64"
+      },
+      {
+        "name": "accession",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      },
+      {
+        "name": "fact",
+        "type": "tuple",
+        "internalType": "struct IThesisGate.Fact",
+        "components": [
+          {
+            "name": "tag",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "unit",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "startDay",
+            "type": "uint32",
+            "internalType": "uint32"
+          },
+          {
+            "name": "endDay",
+            "type": "uint32",
+            "internalType": "uint32"
+          },
+          {
+            "name": "value",
+            "type": "int128",
+            "internalType": "int128"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      }
+    ],
+    "stateMutability": "pure"
+  }
+]

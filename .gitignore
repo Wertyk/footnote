@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+.worktrees/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+coverage/
+.DS_Store
+*.tsbuildinfo
+.agent/

@@ -1,0 +1,36 @@
+{
+  "name": "@footnote/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@base-org/account": "catalog:",
+    "@fontsource-variable/roboto-serif": "catalog:",
+    "@fontsource/courier-prime": "catalog:",
+    "@footnote/application": "workspace:*",
+    "@footnote/contracts-abi": "workspace:*",
+    "@footnote/domain": "workspace:*",
+    "@footnote/infrastructure": "workspace:*",
+    "@tanstack/react-query": "catalog:",
+    "ox": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "viem": "catalog:",
+    "wagmi": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "vite": "catalog:"
+  }
+}

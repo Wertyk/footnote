@@ -1,0 +1,14 @@
+{
+  "name": "@footnote/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "catalog:",
+    "base-std": "github:base/base-std#v2.0.0-Denim",
+    "forge-std": "github:foundry-rs/forge-std#v1.17.0"
+  }
+}

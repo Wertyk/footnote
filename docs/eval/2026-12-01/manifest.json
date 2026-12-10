@@ -1,0 +1,67 @@
+{
+  "promptHash": "0x69bd42c522657b46e47303908dbff1719c7c62cd14f38d8dad733062ed89af1c",
+  "notesHash": "0xbf49112151100e12f5092a21036bc77e88b146b71206b12dc4c43e2dc4ddf549",
+  "rulesVersion": 1,
+  "filings": {
+    "50863": {
+      "accession": "0000050863-26-000191",
+      "sourceHash": "0x12c928ab6734c0cc828fbcf3e161962882ee089bf67049f976be42b29442dfb5",
+      "root": "0xf038bf5e9b3e4827ad5c5232dbcb075d2c7875dc2a50256e58415054321e022e"
+    },
+    "320193": {
+      "accession": "0000320193-26-000026",
+      "sourceHash": "0x5138e594eee7242f028342e6f16a5339d445753b6e1775f1195b78e6d9b10f96",
+      "root": "0x550aa3dadc07f0d1cf54c56ca67ef9faf359ebf3bb85385dfe4fcf45b9330ae5"
+    },
+    "789019": {
+      "accession": "0001193125-26-436133",
+      "sourceHash": "0xa470dd7e58fa6d9030a30302dcd4297c6d63ccf1ed878bddb03cc5176a8d7e2f",
+      "root": "0x585be939f5b6075056d454be65d2e156c576b9807c219deb9e1f7233829c4ba7"
+    },
+    "1018724": {
+      "accession": "0001018724-26-000040",
+      "sourceHash": "0x28ef15f5e3ad4c067af7e94ed0603c0cc8a7f03ac7c4b4e8471ea898c6193e4d",
+      "root": "0xa134706ccd7e596c72c12c886f6e404a1384379955faa78d625c412947475fb4"
+    },
+    "1045810": {
+      "accession": "0001045810-26-000075",
+      "sourceHash": "0x32afdf80481ae30bb5bca3faed7c1d6df90447e1883fbbaf71afd7219fe9ba07",
+      "root": "0xa60a7573cb1d466f63361fbd3acb02d73467b2c9c5a5c67f2b70e243635116e6"
+    },
+    "1050446": {
+      "accession": "0001050446-26-000060",
+      "sourceHash": "0xf234182916229a7ca4099342f8bd8c302f135e33729f84cb580317aaca969ab9",
+      "root": "0x0d6092a1bd162f1e1f3c87e830ac2f948a3a9c34c075ddafb4986d7d5d1ff046"
+    },
+    "1318605": {
+      "accession": "0001628280-26-066775",
+      "sourceHash": "0x8a420d3c02d09b4b1e168837f92d1181d6f341b0b1a53e0606d5570961abfeb7",
+      "root": "0x6b7f84a924b7e1d86eaf7b4e6e9561344405002d655edab9c4a974e77ca30461"
+    },
+    "1326801": {
+      "accession": "0001628280-26-066773",
+      "sourceHash": "0xb5cf9a12c517aaadfb8a5a17e01104faea0194d718b244f412f97c627fd68f25",
+      "root": "0x19eb11e7414f4349b6b960acee3adf4c4943bc7987d92edc0f59cdddcfdede57"
+    },
+    "1652044": {
+      "accession": "0001652044-26-000084",
+      "sourceHash": "0xdffeb09b7b29dd0387d92c8d9751f7759170fe6647213043fa6915d68fb69b72",
+      "root": "0x7c57341741349801a8681f14c328738feb62352d340cc2e12bd85baeb4b6b710"
+    },
+    "1679788": {
+      "accession": "0001679788-26-000122",
+      "sourceHash": "0xca4879c09de76e5789be8eefa093f51b32a019731de2b7630f1419f29c14308a",
+      "root": "0xa55e4f8476f84a9fa9e0156e2c8a5941aa5a35801c5c47e48a0322e9b7b80147"
+    },
+    "1876042": {
+      "accession": "0001876042-26-000311",
+      "sourceHash": "0x4387a5f0cc22226b02ec9dcb231fa6b1c79666ca8a2b251cf4a0d6f635a50a4a",
+      "root": "0x1cf5a1fd1e7d2d590ae1b40659cdbc927c71c4b023dc84680d627285f4cf7018"
+    },
+    "2023554": {
+      "accession": "0001628280-26-068601",
+      "sourceHash": "0xae59476890bffb292b2d249aaf72ebbe8787c5470240dd31a752e7c21cc25cb3",
+      "root": "0xa2f24712d4f92ef31ddc57fe367e765fa347a0e39d7dd7e826a4dbb518f0fc8f"
+    }
+  }
+}

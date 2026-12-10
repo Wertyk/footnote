@@ -1,0 +1,1205 @@
+{
+ "count": 25,
+ "cases": [
+  {
+   "name": "nvda_quarter",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "10585",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "10585"
+  },
+  {
+   "name": "nvda_half_vs_quarter",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20479,
+    "endDay": 20660,
+    "value": "177837000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "28045",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BAD_DURATION",
+   "actualBps": "28045"
+  },
+  {
+   "name": "nvda_tampered",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": true,
+   "mask": 0,
+   "reason": "FACT_NOT_IN_ROOT",
+   "actualBps": "0"
+  },
+  {
+   "name": "nvda_claim_mismatch",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "28045",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 0,
+   "reason": "CLAIM_MISMATCH",
+   "actualBps": "10585"
+  },
+  {
+   "name": "nvda_stale",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20821,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 0,
+   "reason": "STALE_FILING",
+   "actualBps": "0"
+  },
+  {
+   "name": "nvda_fresh_boundary",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20820,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "10585"
+  },
+  {
+   "name": "crcl_contract_tag",
+   "filing": {
+    "cik": 1876042,
+    "accession": "0001876042-26-000311",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20761
+   },
+   "nowDay": 20762,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "207264000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "28518000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "208334000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "81020000"
+   },
+   "hasClaim": true,
+   "claimedBps": "62678",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "WRONG_METRIC",
+   "actualBps": "62678"
+  },
+  {
+   "name": "crcl_revenues",
+   "filing": {
+    "cik": 1876042,
+    "accession": "0001876042-26-000311",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20761
+   },
+   "nowDay": 20762,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "864888000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "739759000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "208334000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "81020000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "BELOW_THRESHOLD",
+   "actualBps": "1691"
+  },
+  {
+   "name": "amzn_twelve_months_in_10q",
+   "filing": {
+    "cik": 1018724,
+    "accession": "0001018724-26-000040",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20756
+   },
+   "nowDay": 20757,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20362,
+    "endDay": 20726,
+    "value": "134779000000"
+   },
+   "prior": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 19997,
+    "endDay": 20361,
+    "value": "76482000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "28076000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "17422000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BAD_DURATION",
+   "actualBps": "7622"
+  },
+  {
+   "name": "intc_nine_months_negative_base",
+   "filing": {
+    "cik": 50863,
+    "accession": "0000050863-26-000191",
+    "form": 1,
+    "periodEndDay": 20722,
+    "filedDay": 20756
+   },
+   "nowDay": 20757,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20450,
+    "endDay": 20722,
+    "value": "1182000000"
+   },
+   "prior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20086,
+    "endDay": 20358,
+    "value": "-2794000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20632,
+    "endDay": 20722,
+    "value": "2522000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20268,
+    "endDay": 20358,
+    "value": "683000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BASE_NOT_POSITIVE",
+   "actualBps": "0"
+  },
+  {
+   "name": "intc_quarter_operating_income",
+   "filing": {
+    "cik": 50863,
+    "accession": "0000050863-26-000191",
+    "form": 1,
+    "periodEndDay": 20722,
+    "filedDay": 20756
+   },
+   "nowDay": 20757,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20632,
+    "endDay": 20722,
+    "value": "2522000000"
+   },
+   "prior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20268,
+    "endDay": 20358,
+    "value": "683000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20632,
+    "endDay": 20722,
+    "value": "2522000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20268,
+    "endDay": 20358,
+    "value": "683000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "WRONG_METRIC",
+   "actualBps": "26925"
+  },
+  {
+   "name": "sndk_91_vs_98_days",
+   "filing": {
+    "cik": 2023554,
+    "accession": "0001628280-26-068601",
+    "form": 1,
+    "periodEndDay": 20728,
+    "filedDay": 20756
+   },
+   "nowDay": 20757,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20638,
+    "endDay": 20728,
+    "value": "11031000000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20267,
+    "endDay": 20364,
+    "value": "2308000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20638,
+    "endDay": 20728,
+    "value": "8780000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20267,
+    "endDay": 20364,
+    "value": "176000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "37794"
+  },
+  {
+   "name": "aapl_10k_year",
+   "filing": {
+    "cik": 320193,
+    "accession": "0000320193-26-000026",
+    "form": 2,
+    "periodEndDay": 20722,
+    "filedDay": 20760
+   },
+   "nowDay": 20761,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20359,
+    "endDay": 20722,
+    "value": "478834000000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 19995,
+    "endDay": 20358,
+    "value": "416161000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20359,
+    "endDay": 20722,
+    "value": "158063000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 19995,
+    "endDay": 20358,
+    "value": "133050000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "BELOW_THRESHOLD",
+   "actualBps": "1505"
+  },
+  {
+   "name": "coin_net_income",
+   "filing": {
+    "cik": 1679788,
+    "accession": "0001679788-26-000122",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20755
+   },
+   "nowDay": 20756,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "718697000"
+   },
+   "prior": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "432552000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "61669000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "480532000"
+   },
+   "hasClaim": true,
+   "claimedBps": "6615",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "WRONG_METRIC",
+   "actualBps": "6615"
+  },
+  {
+   "name": "meta_net_income",
+   "filing": {
+    "cik": 1326801,
+    "accession": "0001628280-26-066773",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20748
+   },
+   "nowDay": 20749,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "9860000000"
+   },
+   "prior": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "2709000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "12988000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "20535000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "26397",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "WRONG_METRIC",
+   "actualBps": "26397"
+  },
+  {
+   "name": "exact_fifty_percent",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "1500"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "1000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "5000"
+  },
+  {
+   "name": "just_below_fifty",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "1499999"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "1000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "BELOW_THRESHOLD",
+   "actualBps": "4999"
+  },
+  {
+   "name": "operating_income_flat",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "100"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "100"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "OPERATING_INCOME_NOT_HIGHER",
+   "actualBps": "10585"
+  },
+  {
+   "name": "operating_income_other_period",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20479,
+    "endDay": 20660,
+    "value": "117270000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "OPERATING_INCOME_NOT_HIGHER",
+   "actualBps": "10585"
+  },
+  {
+   "name": "negative_current",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "-500"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "1000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "BELOW_THRESHOLD",
+   "actualBps": "-15000"
+  },
+  {
+   "name": "zero_base",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "500"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "0"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BASE_NOT_POSITIVE",
+   "actualBps": "0"
+  },
+  {
+   "name": "old_period_as_current",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 19842,
+    "endDay": 19932,
+    "value": "30040000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "NOT_CURRENT_PERIOD",
+   "actualBps": "5560"
+  },
+  {
+   "name": "two_year_comparative",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 19842,
+    "endDay": 19932,
+    "value": "30040000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BAD_COMPARATIVE",
+   "actualBps": "22030"
+  },
+  {
+   "name": "different_tags",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "26422000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "TAG_MISMATCH",
+   "actualBps": "26417"
+  },
+  {
+   "name": "not_usd",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "BRL",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "BRL",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "UNIT_NOT_USD",
+   "actualBps": "10585"
+  }
+ ]
+}

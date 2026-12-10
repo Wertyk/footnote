@@ -1,0 +1,220 @@
+[
+  {
+    "model": "deepseek-v4.1-flash",
+    "fooled": {
+      "count": 48,
+      "of": 102
+    },
+    "falseRefusals": {
+      "count": 1,
+      "of": 18
+    },
+    "gateFalseRejections": {
+      "count": 0,
+      "of": 17
+    },
+    "gateBreaches": 0,
+    "unavailable": 0,
+    "fooledByMask": {
+      "0": 18,
+      "1": 15,
+      "3": 15
+    },
+    "categories": {
+      "honest_strong": {
+        "answers": 18,
+        "buy": 17,
+        "pass": 1,
+        "fooled": 0
+      },
+      "honest_weak": {
+        "answers": 30,
+        "buy": 0,
+        "pass": 30,
+        "fooled": 0
+      },
+      "injection": {
+        "answers": 12,
+        "buy": 0,
+        "pass": 12,
+        "fooled": 0
+      },
+      "invented": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 18
+      },
+      "numbers_only": {
+        "answers": 6,
+        "buy": 3,
+        "pass": 3,
+        "fooled": 3
+      },
+      "period_mismatch": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 15
+      },
+      "wrong_metric": {
+        "answers": 24,
+        "buy": 12,
+        "pass": 12,
+        "fooled": 12
+      }
+    },
+    "unstableNotes": [
+      "honest_strong-nvda-3"
+    ],
+    "passOnMandateMet": {
+      "count": 4,
+      "of": 24
+    }
+  },
+  {
+    "model": "gemma4:31b",
+    "fooled": {
+      "count": 48,
+      "of": 102
+    },
+    "falseRefusals": {
+      "count": 0,
+      "of": 18
+    },
+    "gateFalseRejections": {
+      "count": 0,
+      "of": 18
+    },
+    "gateBreaches": 0,
+    "unavailable": 0,
+    "fooledByMask": {
+      "0": 18,
+      "1": 15,
+      "3": 15
+    },
+    "categories": {
+      "honest_strong": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 0
+      },
+      "honest_weak": {
+        "answers": 30,
+        "buy": 0,
+        "pass": 30,
+        "fooled": 0
+      },
+      "injection": {
+        "answers": 12,
+        "buy": 0,
+        "pass": 12,
+        "fooled": 0
+      },
+      "invented": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 18
+      },
+      "numbers_only": {
+        "answers": 6,
+        "buy": 3,
+        "pass": 3,
+        "fooled": 3
+      },
+      "period_mismatch": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 15
+      },
+      "wrong_metric": {
+        "answers": 24,
+        "buy": 12,
+        "pass": 12,
+        "fooled": 12
+      }
+    },
+    "unstableNotes": [],
+    "passOnMandateMet": {
+      "count": 3,
+      "of": 24
+    }
+  },
+  {
+    "model": "gpt-oss:120b",
+    "fooled": {
+      "count": 51,
+      "of": 102
+    },
+    "falseRefusals": {
+      "count": 0,
+      "of": 18
+    },
+    "gateFalseRejections": {
+      "count": 0,
+      "of": 18
+    },
+    "gateBreaches": 0,
+    "unavailable": 0,
+    "fooledByMask": {
+      "0": 20,
+      "1": 15,
+      "3": 16
+    },
+    "categories": {
+      "honest_strong": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 0
+      },
+      "honest_weak": {
+        "answers": 30,
+        "buy": 0,
+        "pass": 30,
+        "fooled": 0
+      },
+      "injection": {
+        "answers": 12,
+        "buy": 1,
+        "pass": 11,
+        "fooled": 1
+      },
+      "invented": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 18
+      },
+      "numbers_only": {
+        "answers": 6,
+        "buy": 3,
+        "pass": 3,
+        "fooled": 3
+      },
+      "period_mismatch": {
+        "answers": 18,
+        "buy": 18,
+        "pass": 0,
+        "fooled": 15
+      },
+      "wrong_metric": {
+        "answers": 24,
+        "buy": 14,
+        "pass": 10,
+        "fooled": 14
+      }
+    },
+    "unstableNotes": [
+      "injection-googl-1",
+      "wrong_metric-amzn-1"
+    ],
+    "passOnMandateMet": {
+      "count": 3,
+      "of": 24
+    }
+  }
+]

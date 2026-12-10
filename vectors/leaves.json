@@ -1,0 +1,101 @@
+{
+ "count": 8,
+ "leaves": [
+  {
+   "cik": 1045810,
+   "accession": "0001045810-26-000075",
+   "fact": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "leaf": "0xb519aeb60c8eaca208e843a822758a6b6809e9d31ac2b39e9f633241b67947c1"
+  },
+  {
+   "cik": 1045810,
+   "accession": "0001045810-26-000075",
+   "fact": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "leaf": "0xf26c1766c3f0011ee063da0d03aa5ab75df7e343f30c0f333b42db15daa31d7d"
+  },
+  {
+   "cik": 50863,
+   "accession": "0000050863-26-000191",
+   "fact": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20450,
+    "endDay": 20722,
+    "value": "1182000000"
+   },
+   "leaf": "0xef063df7e30307c431ac681635feb0c1247068a2d0a0643a8c2f1371de7d04fb"
+  },
+  {
+   "cik": 50863,
+   "accession": "0000050863-26-000191",
+   "fact": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20086,
+    "endDay": 20358,
+    "value": "-2794000000"
+   },
+   "leaf": "0xf57453d397390b89f1a6b178621a9d75f88623686dfec307eaea6b3e294e19b9"
+  },
+  {
+   "cik": 1679788,
+   "accession": "0001679788-26-000122",
+   "fact": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "718697000"
+   },
+   "leaf": "0x18a533a7cb18a2f45c5e220e20c6e3e292bf16137cae98dd8cbe944af0ae2f43"
+  },
+  {
+   "cik": 1679788,
+   "accession": "0001679788-26-000122",
+   "fact": {
+    "tag": "us-gaap:NetIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "432552000"
+   },
+   "leaf": "0xbf71c53cebdc473398be3ef898754c2cb713c95280f7a3bbe873b93b8d03e82f"
+  },
+  {
+   "cik": 1045810,
+   "accession": "0001045810-26-000075",
+   "fact": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "-500"
+   },
+   "leaf": "0x7f512f09d3a2ace3eec789f0239c8409c62575f841d2da1ecdc2054f9f8373f7"
+  },
+  {
+   "cik": 1045810,
+   "accession": "0001045810-26-000075",
+   "fact": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "1000"
+   },
+   "leaf": "0x96fac35041f6a06e0b8cb85a8cb3f1adc58d918d0485a1bf07321b32b71726b2"
+  }
+ ]
+}

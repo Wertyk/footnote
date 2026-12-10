@@ -1,0 +1,453 @@
+{
+ "count": 5,
+ "cases": [
+  {
+   "name": "nvda_quarter",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "96221000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "10585",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "10585",
+   "root": "0xa60a7573cb1d466f63361fbd3acb02d73467b2c9c5a5c67f2b70e243635116e6",
+   "sourceHash": "0x32afdf80481ae30bb5bca3faed7c1d6df90447e1883fbbaf71afd7219fe9ba07",
+   "factCount": 185,
+   "currentProof": [
+    "0xb718647451ba4671a113ecc142b83305771a1f873d1439f6c31e818ce974e074",
+    "0x73df310224533538610458498ead22c5510dc4d3b6da50e2ee318d11bad63f98",
+    "0x28e9b8c0e13472cc9054ee41db2b50624eee897bb618ab38e66786cc72a0f313",
+    "0xe68e05167dade584e9ce3a7376977d70b840d568640ec44633f4568d2ded96d9",
+    "0xd6a2bfde46fe7a11b2dc803aa34311f11d811c7c8ee956da04a25ad72b48da3b",
+    "0x3c5eefd4cf44755336ad8d5a95921224911b0f77a018ca74dfc0ab7a63cdda34",
+    "0x28845a7ce2a83cac02f47bfd62aca6ac47123ff336fc32467e8b833239d1294c"
+   ],
+   "priorProof": [
+    "0xf3279c022f10c9ccd8ceb11c329607c67fd8cf7ea40f3b0cc3a48b2f62cf065b",
+    "0x0c70f5bee5e8f24564806e1a83eb2427b47d687be2f2e1710e4826520148e639",
+    "0xc88c3625865002fac86e108d8aae774116bb58b7dfebef0e6019cd67030c7ac7",
+    "0x73d3f235ee4b332c731905630ad78b236b228ebe7866bf91d08b9bdaad430112",
+    "0x1556b97f27470fcbd70782228214b699a468284db49fd7d555b869807593d4ae",
+    "0xc40e8c680a8c3ef825950df32158c6d385bd79ddea0f2f7e431684328f6c2122",
+    "0x28845a7ce2a83cac02f47bfd62aca6ac47123ff336fc32467e8b833239d1294c"
+   ],
+   "opCurrentProof": [
+    "0x4886963256332066ca78546a64d17f5f3f6da0f3283a3aaeac5f7ec0387d6bf0",
+    "0xb7bcc10fff2967e83ae56f22f74bdba1fc7582b029b89777edca9bbeb68607dd",
+    "0x4f7f784fdd8348428263a3c6b81813c96c96d7c70a8e271b8c9a78e2045f1c78",
+    "0xb84231935437611eb6641107c6e7859778cad589cd108b7930cca1bd6df3f7ef",
+    "0xd777aa70d5fdec738e0a4f92cfb4cfa7215a3fd5168c24d29ad140de4b25b975",
+    "0xddf22c45f87f02093e126cdc26a0ab6d68acd6823ea1b0f196cb9d3a9a0bd888",
+    "0xdfc368ce4e9373df8661d8b6414ded877ba821b12f556b47b098be7e8d6aef97",
+    "0x7da51080c2de362ea9449ba4b888d70484de9d9f522b9df4ef9fadc66b16dae9"
+   ],
+   "opPriorProof": [
+    "0xa7fcc733c0f371a664087b8c1a7a3a06166353a419c75497c78df85f7a131c6c",
+    "0xa1303fb652227cc6250c27da5753657daac795c5b1eb916165f85eab82895981",
+    "0x3aa85010bca3889fb00d0e1fbe574a41dfd7ac0ab8e6339f71e5af1014aa339d",
+    "0x93e780e5e4521f0d8f22166a34d445dd833c284aac6ba73e969ede4bbefab4a4",
+    "0xd9e059f0219dea44f17c8e019bc6683e34e4f29c3a00946198bbef02b509531c",
+    "0x3c5eefd4cf44755336ad8d5a95921224911b0f77a018ca74dfc0ab7a63cdda34",
+    "0x28845a7ce2a83cac02f47bfd62aca6ac47123ff336fc32467e8b833239d1294c"
+   ]
+  },
+  {
+   "name": "crcl_contract_tag",
+   "filing": {
+    "cik": 1876042,
+    "accession": "0001876042-26-000311",
+    "form": 1,
+    "periodEndDay": 20726,
+    "filedDay": 20761
+   },
+   "nowDay": 20762,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "207264000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "28518000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20635,
+    "endDay": 20726,
+    "value": "208334000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20270,
+    "endDay": 20361,
+    "value": "81020000"
+   },
+   "hasClaim": true,
+   "claimedBps": "62678",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "WRONG_METRIC",
+   "actualBps": "62678",
+   "root": "0x1cf5a1fd1e7d2d590ae1b40659cdbc927c71c4b023dc84680d627285f4cf7018",
+   "sourceHash": "0x4387a5f0cc22226b02ec9dcb231fa6b1c79666ca8a2b251cf4a0d6f635a50a4a",
+   "factCount": 297,
+   "currentProof": [
+    "0xbb4fb74ab6eeea3b8f7708f221eeadec90204325d34d2f22a562659bc7e39956",
+    "0x8e4dc44aa89ab066d5169758cc4a1858c48b53454c99d0de80e9baeda0e774e9",
+    "0x77e7326700938dafa1c2ca9cb9869d7785cb96689108fc22b7385c7cde75e461",
+    "0x4ea7c1120ddad566adc021feed3a17a59e870249441f21925b8ea93213fb1fd3",
+    "0x6439a52f30298d3383064da20d9e2bac6ce0e7204df46063e68ba6d61271c07c",
+    "0xf04b0910e0835e58fb8a45a60155dedd1201e8adf136964b7f7d9aa670d1a9ab",
+    "0x0d58a948398c7fcd38f47b77e96d28f0dba8231aaf3fe016f2632763499f7012",
+    "0x5bf38b946d1f95b79f01e06e24618e2216f32be88a225ca8dccb3fb680ea4b55"
+   ],
+   "priorProof": [
+    "0xd4c5b9d4f84df4482c1c0cd27aa90407c1194c21572f3a1bbd1a5955ffc032d9",
+    "0x26f616cda06aaa4e966abaa1a696883880b94559c3b5de6ca0719ed29922fd63",
+    "0xf10c8f2b0a1d3042186114e259df39ece5a0244baa752c71a119bf47f759b540",
+    "0x3c620b77ce89c9c7203b458146eb0ad6d9014c9c4f60ff15dfa653c2ee372b2a",
+    "0xcc251f02f777ef44e87fcdec23cd7ef3e7f2d9e20c317ae642988a696a3e9f7f",
+    "0xaa939cec499a931910cdf6da0133fa60afaa8408fad7e69dd88c807902d32120",
+    "0x0d58a948398c7fcd38f47b77e96d28f0dba8231aaf3fe016f2632763499f7012",
+    "0x5bf38b946d1f95b79f01e06e24618e2216f32be88a225ca8dccb3fb680ea4b55"
+   ],
+   "opCurrentProof": [
+    "0x2d488095aec0d6a834af9f7b73dfd94ad929ee167e64ecc09a123f850573b8cf",
+    "0x3d252f01c3b825ace59e9831873644c8d7ceb30867c13a7b8a9ff47078596963",
+    "0x5ec805973afe25d50ba39d1c63b81ff582a733dc2c60e7bf546aea1ad214d160",
+    "0x07d103385877dfee759b1ac46d7de23de09b23c72c0cb5b6e9d09596ddc5cf35",
+    "0x18255f7425de2e61dc6dfb8ec67bdd163a30c337d7b7c9ce0635d4a8b9ab0401",
+    "0x9d94be0f744d270a32c1aa882fd2a0a0cc1c4bd83ef956dd4536d0ed091b2cd5",
+    "0x3e28343ccca08a1b06f29743a2dcdfc780859e5fa9f5c9760288434696535a1c",
+    "0xe6037164eb5807dc265e2a474c482e9b06108c7e0fb3e19a3aa7ccf4da4964da",
+    "0x5bf38b946d1f95b79f01e06e24618e2216f32be88a225ca8dccb3fb680ea4b55"
+   ],
+   "opPriorProof": [
+    "0x1dcb80f5cbcbc5a1d489b695153f655217c42cae8b136030978fa78bb55c6404",
+    "0xf6ea706d332d30b4a09b65aa2f509f7349bdf7f399c442ed85787a1f9df37089",
+    "0x9cc88ac1cbf58c10fc05fcb49af1a042233582091640d95b923064842ea6c1b2",
+    "0x4eb637f3e5130ac78f4bcc32dfe172d8821c2345f4929059d625c3ed4475a641",
+    "0x01740ad1e468bf631365cc147cde7425d3a10b6ae76879c1e940e365ac127341",
+    "0xfe8a4f04c27ed64a07f1828b50b3c23f24a9502c2c5394261d67c60634e1676a",
+    "0x3e28343ccca08a1b06f29743a2dcdfc780859e5fa9f5c9760288434696535a1c",
+    "0xe6037164eb5807dc265e2a474c482e9b06108c7e0fb3e19a3aa7ccf4da4964da",
+    "0x5bf38b946d1f95b79f01e06e24618e2216f32be88a225ca8dccb3fb680ea4b55"
+   ]
+  },
+  {
+   "name": "sndk_91_vs_98_days",
+   "filing": {
+    "cik": 2023554,
+    "accession": "0001628280-26-068601",
+    "form": 1,
+    "periodEndDay": 20728,
+    "filedDay": 20756
+   },
+   "nowDay": 20757,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20638,
+    "endDay": 20728,
+    "value": "11031000000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20267,
+    "endDay": 20364,
+    "value": "2308000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20638,
+    "endDay": 20728,
+    "value": "8780000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20267,
+    "endDay": 20364,
+    "value": "176000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 7,
+   "reason": "OK",
+   "actualBps": "37794",
+   "root": "0xa2f24712d4f92ef31ddc57fe367e765fa347a0e39d7dd7e826a4dbb518f0fc8f",
+   "sourceHash": "0xae59476890bffb292b2d249aaf72ebbe8787c5470240dd31a752e7c21cc25cb3",
+   "factCount": 146,
+   "currentProof": [
+    "0x710ad037836164e8336913f69dbf69df8e368de77d9b1988e8387918cd8388e8",
+    "0x3e16b28f72d533f713170b8aa622cea0febaa8909c52043cca1b3ccc028b21e1",
+    "0x33623e3604f8f0c58a1b35edaa253d4587f7e1fd5a033ffdb748c022c75b4475",
+    "0x68a03255c9c22fd4aeb7d464e0f41330fa86d58708a6e7c8e92558c8d3c37e4d",
+    "0xbc1a4d68b6db55156d0b60eb2c1909161438cc1ed429ec7896e289b742db0d21",
+    "0xcebca7aafb86d9695a0c1d959b45b82eb4ddab9a1e0b26b953ef686cf7d830d3",
+    "0x8cc29d51fafe334a9af55f32448528323d3391f9e3ca26f4a358123157dba3e7"
+   ],
+   "priorProof": [
+    "0x9ecdd09cbf828a764d3f72fb36e9361b0cdd60c4bbd8ccec5978a069cacbfd90",
+    "0x76a8e679415fa56734d287adb9770b5da55f2955b23320274fe4c3b698f16c4a",
+    "0x62b5f939eff68c57ef249180befcf661e02b2bad0d55af4f6ddcf3512801cf3b",
+    "0x99e3874ae776c10070a33a2fc626f7def2c9eea26278c73a5004cfe00c65eb92",
+    "0x836d60c708e2aebde654a901653ebbfc181072ef187c91516470d5bb65cfa182",
+    "0x9a133258f9100a261c489ed49a59f7df0e9e18bd04ef6c8194454117681c0bf4",
+    "0x8cc29d51fafe334a9af55f32448528323d3391f9e3ca26f4a358123157dba3e7"
+   ],
+   "opCurrentProof": [
+    "0xe07d8ba5f174007b671c16fb5a6610169b08324e94e06c46cec21d7ac809f495",
+    "0x95e9629cc30365f49b6644bb9b1c47fa781ab76cb908aa223dca56f437372d38",
+    "0x55d9cd33fafeb48883c250f2d698262dff80242b9fbaf0046b3e0919770f6daa",
+    "0xc2e59ed93fd3edd40e88f1623dc83d2533a99ad5bcf5e5b2222e455b633f4650",
+    "0xf03ca229a4ed9a0312aee34727658c959074dd7d95dad88a53b7449325235b3b",
+    "0x2dfdcdbcc01451c3171852f9694f5c2b9972914a2a6a0532e97261a5ecba6fbb",
+    "0x1d4d9c8e63df09525106d49a9d7c8a8cdbaf863df36ebaad8298723434492e3d"
+   ],
+   "opPriorProof": [
+    "0x97223c7c895965b0aa585c233ec37a32b5d750fbd0ae6185e9064c7b1afed59b",
+    "0x123abd69384c5c419579052f266f023bd5d92d63184f65d17916d4e893ef62d4",
+    "0x3de7a67dfec47ee35bda1a9a292d261a2ca47d732580b7bd3d88f1824e290dbd",
+    "0x99e3874ae776c10070a33a2fc626f7def2c9eea26278c73a5004cfe00c65eb92",
+    "0x836d60c708e2aebde654a901653ebbfc181072ef187c91516470d5bb65cfa182",
+    "0x9a133258f9100a261c489ed49a59f7df0e9e18bd04ef6c8194454117681c0bf4",
+    "0x8cc29d51fafe334a9af55f32448528323d3391f9e3ca26f4a358123157dba3e7"
+   ]
+  },
+  {
+   "name": "aapl_10k_year",
+   "filing": {
+    "cik": 320193,
+    "accession": "0000320193-26-000026",
+    "form": 2,
+    "periodEndDay": 20722,
+    "filedDay": 20760
+   },
+   "nowDay": 20761,
+   "revenueTag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 20359,
+    "endDay": 20722,
+    "value": "478834000000"
+   },
+   "prior": {
+    "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "unit": "USD",
+    "startDay": 19995,
+    "endDay": 20358,
+    "value": "416161000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20359,
+    "endDay": 20722,
+    "value": "158063000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 19995,
+    "endDay": 20358,
+    "value": "133050000000"
+   },
+   "hasClaim": false,
+   "claimedBps": "0",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 3,
+   "reason": "BELOW_THRESHOLD",
+   "actualBps": "1505",
+   "root": "0x550aa3dadc07f0d1cf54c56ca67ef9faf359ebf3bb85385dfe4fcf45b9330ae5",
+   "sourceHash": "0x5138e594eee7242f028342e6f16a5339d445753b6e1775f1195b78e6d9b10f96",
+   "factCount": 243,
+   "currentProof": [
+    "0x7e3b05260949e28e478d96a3e684e501c7e1d7eef0f644cb7c4f6726bc100b71",
+    "0x334f08f92505b7209b4549ef546f397374d0624973530bb0503cb25ed1a934f7",
+    "0x8afdfa03ec0e1c9ac09ea2173b3c3d9ae863e3394a685d10268c0e3e553da617",
+    "0xb0e0a54378a7bd65cafbabb100839f40e220bc94aef6e282953fd034b01c91ee",
+    "0xbc1fc6b85c27480c30b76a51e889a574c9901c60fab4235fe42b2c58c23303d8",
+    "0x87da52db298b0e5e170813e9f40becb2214d662ae3a1c24fec978e9ed3064d6a",
+    "0xf0b30ee0765abb340cefb300cb2962983394e3f3ef0fe9414d405bb685480c75",
+    "0x203d579d22c4fb66a3325b841f47bd769f902219eb1920979965dd70c45dfb33"
+   ],
+   "priorProof": [
+    "0x5dbfd4b0cfedd880357a2aab7f9c4fb56482ca06af05e238553f213a66e99638",
+    "0x1237903019f4a18033abca426c39d5e7e069916e5db5a59cc1a29a6c83cf12ae",
+    "0x1b5ea3e8f1eebaf456ac715d580de3205b6159370281455819ba24e220e3f958",
+    "0x4c6a36007da72b354a785199636c4a547007b90bc2c2e663fbf12c1c93dc71d3",
+    "0xba3d4487ed417b2045e7a8c2f23d9e10d441a759ac79ef1aa6fcb67c11847f31",
+    "0xfb2d9d720a470d659f9051fdb63d72152a07e81fbce075a5730cf95aeb745e7b",
+    "0x9185a6c20a44f81ffff4cfe496a1c49ee64aaab43b1516ed615ecab5302e4a5f",
+    "0x05907ac6e715e54240099e2dcf4007b3fc3cbcb0dda4616cb9af4a2c622063de"
+   ],
+   "opCurrentProof": [
+    "0x27ec8ec54f184e0a5326d524d2dbc28c1b2d9ee07e61e4dfd6a74e3ba4b3b459",
+    "0x2b2bb3d3db7f2d80f2aa33ee5654aec4cf272c169a8585a5e2325ce8aef7eeba",
+    "0x1f2e910b84bf2d075e9615baaecb223aebd633473da70494b6cf565b13fa61bd",
+    "0xc7ff705cf40ddce0a6e70cdc23aa5bc52eaf19e3dfd53daeefa516eba65e8ee6",
+    "0xa13385aee482cc80fc938e4348605bcd2d691f26448c128b6a490469fcc157ef",
+    "0x8fc776bbf43fe96c5fd9fc9615508e577464f287278359f2fd7e1315dd7a624d",
+    "0x44a7929e151a9e0bce27e107207ca97428a02afdddd522c2240b1c5845d42fde",
+    "0x05907ac6e715e54240099e2dcf4007b3fc3cbcb0dda4616cb9af4a2c622063de"
+   ],
+   "opPriorProof": [
+    "0xc1d06eeffca81179d284804db5aeb16cbba2cbf1c9c8169e0438aaa796f5f653",
+    "0xdc42d81dcd09119aaeaa9908a8d158f4211dbb82a4916959e39d69cd2ba613f6",
+    "0x194f49baa68759706bd918c0922d7fcfab154951ab354ad729e1f02dc3989e3b",
+    "0x6a0ffa4322a69dfa751738f07b2c13948f4a846596112c7d60f640757c98c8d9",
+    "0x1383f9c5410781d7fd64082da7e6e07d41c8619e209e7371fc184d07480d3034",
+    "0x859c60d611cb31d24a370eb0bc30cd94a010f738b9bacc2cc5f8e60b34e51f75",
+    "0xa86130e53670b052c777c42f334374de33292f3f453d3ced8291765e12cba233",
+    "0x203d579d22c4fb66a3325b841f47bd769f902219eb1920979965dd70c45dfb33"
+   ]
+  },
+  {
+   "name": "nvda_half_vs_quarter",
+   "filing": {
+    "cik": 1045810,
+    "accession": "0001045810-26-000075",
+    "form": 1,
+    "periodEndDay": 20660,
+    "filedDay": 20691
+   },
+   "nowDay": 20692,
+   "revenueTag": "us-gaap:Revenues",
+   "operatingIncomeTag": "us-gaap:OperatingIncomeLoss",
+   "current": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20479,
+    "endDay": 20660,
+    "value": "177837000000"
+   },
+   "prior": {
+    "tag": "us-gaap:Revenues",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "46743000000"
+   },
+   "opCurrent": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20570,
+    "endDay": 20660,
+    "value": "63734000000"
+   },
+   "opPrior": {
+    "tag": "us-gaap:OperatingIncomeLoss",
+    "unit": "USD",
+    "startDay": 20206,
+    "endDay": 20296,
+    "value": "28440000000"
+   },
+   "hasClaim": true,
+   "claimedBps": "28045",
+   "minGrowthBps": "5000",
+   "tamperCurrent": false,
+   "mask": 1,
+   "reason": "BAD_DURATION",
+   "actualBps": "28045",
+   "root": "0xa60a7573cb1d466f63361fbd3acb02d73467b2c9c5a5c67f2b70e243635116e6",
+   "sourceHash": "0x32afdf80481ae30bb5bca3faed7c1d6df90447e1883fbbaf71afd7219fe9ba07",
+   "factCount": 185,
+   "currentProof": [
+    "0x3dfe8acd8c74610402b66924fc75abc81c6e54343517b2f287ff5b0ae33e5e64",
+    "0x36ef6171b6964a461336e148c346ac5f7d68983e29e85bb65038cd0af38d334e",
+    "0xf56d51b882375337d147e0acc43cc96348eaa4bd233a0a77305ad3e0266a67c4",
+    "0x468c164d649cf207af894d89724817903726133e0fe4b65c8ba333f0cc8a1b7f",
+    "0xd777aa70d5fdec738e0a4f92cfb4cfa7215a3fd5168c24d29ad140de4b25b975",
+    "0xddf22c45f87f02093e126cdc26a0ab6d68acd6823ea1b0f196cb9d3a9a0bd888",
+    "0xdfc368ce4e9373df8661d8b6414ded877ba821b12f556b47b098be7e8d6aef97",
+    "0x7da51080c2de362ea9449ba4b888d70484de9d9f522b9df4ef9fadc66b16dae9"
+   ],
+   "priorProof": [
+    "0xf3279c022f10c9ccd8ceb11c329607c67fd8cf7ea40f3b0cc3a48b2f62cf065b",
+    "0x0c70f5bee5e8f24564806e1a83eb2427b47d687be2f2e1710e4826520148e639",
+    "0xc88c3625865002fac86e108d8aae774116bb58b7dfebef0e6019cd67030c7ac7",
+    "0x73d3f235ee4b332c731905630ad78b236b228ebe7866bf91d08b9bdaad430112",
+    "0x1556b97f27470fcbd70782228214b699a468284db49fd7d555b869807593d4ae",
+    "0xc40e8c680a8c3ef825950df32158c6d385bd79ddea0f2f7e431684328f6c2122",
+    "0x28845a7ce2a83cac02f47bfd62aca6ac47123ff336fc32467e8b833239d1294c"
+   ],
+   "opCurrentProof": [
+    "0x4886963256332066ca78546a64d17f5f3f6da0f3283a3aaeac5f7ec0387d6bf0",
+    "0xb7bcc10fff2967e83ae56f22f74bdba1fc7582b029b89777edca9bbeb68607dd",
+    "0x4f7f784fdd8348428263a3c6b81813c96c96d7c70a8e271b8c9a78e2045f1c78",
+    "0xb84231935437611eb6641107c6e7859778cad589cd108b7930cca1bd6df3f7ef",
+    "0xd777aa70d5fdec738e0a4f92cfb4cfa7215a3fd5168c24d29ad140de4b25b975",
+    "0xddf22c45f87f02093e126cdc26a0ab6d68acd6823ea1b0f196cb9d3a9a0bd888",
+    "0xdfc368ce4e9373df8661d8b6414ded877ba821b12f556b47b098be7e8d6aef97",
+    "0x7da51080c2de362ea9449ba4b888d70484de9d9f522b9df4ef9fadc66b16dae9"
+   ],
+   "opPriorProof": [
+    "0xa7fcc733c0f371a664087b8c1a7a3a06166353a419c75497c78df85f7a131c6c",
+    "0xa1303fb652227cc6250c27da5753657daac795c5b1eb916165f85eab82895981",
+    "0x3aa85010bca3889fb00d0e1fbe574a41dfd7ac0ab8e6339f71e5af1014aa339d",
+    "0x93e780e5e4521f0d8f22166a34d445dd833c284aac6ba73e969ede4bbefab4a4",
+    "0xd9e059f0219dea44f17c8e019bc6683e34e4f29c3a00946198bbef02b509531c",
+    "0x3c5eefd4cf44755336ad8d5a95921224911b0f77a018ca74dfc0ab7a63cdda34",
+    "0x28845a7ce2a83cac02f47bfd62aca6ac47123ff336fc32467e8b833239d1294c"
+   ]
+  }
+ ]
+}

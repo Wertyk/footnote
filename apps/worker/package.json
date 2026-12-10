@@ -1,0 +1,24 @@
+{
+  "name": "@footnote/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@footnote/application": "workspace:*",
+    "@footnote/contracts-abi": "workspace:*",
+    "@footnote/domain": "workspace:*",
+    "@footnote/infrastructure": "workspace:*",
+    "hono": "catalog:",
+    "viem": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "wrangler": "catalog:"
+  }
+}
